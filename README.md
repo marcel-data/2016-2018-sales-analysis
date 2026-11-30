@@ -69,3 +69,7 @@ Key findings and business recommendations will be documented here based on the f
 Aspiring Data Analyst | Nigeria
 
 Learning continuously. Analysing intelligently. Growing consistently.
+
+## Executive Dashboard
+
+![Executive Dashboard](executive-dashboard.png)
