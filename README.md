@@ -72,4 +72,4 @@ Learning continuously. Analysing intelligently. Growing consistently.
 
 ## Executive Dashboard
 
-![Executive Dashboard](executive-dashboard.png)
+![Executive Dashboard](Executive%20Dashboard.png)
